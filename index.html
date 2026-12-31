@@ -1,0 +1,220 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Simon Solutions</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+</head>
+
+<body>
+
+<header class="navbar">
+
+    <a href="#home" class="logo">
+        SIMON<span>.</span>
+    </a>
+
+    <nav>
+        <a href="#home">HOME</a>
+        <a href="#about">ABOUT</a>
+        <a href="#service">SERVICES</a>
+        <a href="#design">DESIGN</a>
+        <a href="#contact">CONTACT</a>
+    </nav>
+
+    <form class="search-box" id="searchForm">
+        <input type="search" id="searchInput"
+               placeholder="Search here">
+        <button type="submit">Search</button>
+    </form>
+
+</header>
+
+
+<main>
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <h1>
+            Welcome To <br>
+            <span>Simon Solutions</span>
+        </h1>
+
+        <h2>Technology & Innovation</h2>
+
+        <p>
+            Simon Solutions is a technology-focused platform
+            dedicated to innovation, modern web design,
+            software development and digital experiences building of future projects.
+
+            Explore our services and discover new possibilities
+            through technology.
+        </p>
+
+        <a href="#about" class="join-btn">
+            EXPLORE MORE
+        </a>
+
+    </div>
+
+
+    <div class="login-card" id="login">
+
+        <h2>Login Here</h2>
+
+        <form id="loginForm">
+
+            <input type="email"
+                   id="email"
+                   placeholder="Enter Email Here"
+                   required>
+
+            <input type="password"
+                   id="password"
+                   placeholder="Enter Password Here"
+                   required>
+
+            <button type="submit" class="login-btn">
+                Login
+            </button>
+
+        </form>
+
+        <p class="signup">
+            Don't have an account?<br>
+            <a href="#contact">Sign up here</a>
+        </p>
+
+        <p class="social-title">Log in with</p>
+
+        <div class="social-links">
+            <a href="https://facebook.com"
+               target="_blank">f</a>
+
+            <a href="https://instagram.com"
+               target="_blank">◎</a>
+
+            <a href="https://twitter.com"
+               target="_blank">𝕏</a>
+
+            <a href="https://google.com"
+               target="_blank">G</a>
+
+            <a href="https://linkedin.com"
+               target="_blank">in</a>
+        </div>
+
+        <p id="loginMessage"></p>
+
+    </div>
+
+</section>
+
+
+<section class="info-section" id="about">
+    <h2>About <span>Simon Solutions</span></h2>
+    <p>
+        Simon Solutions is a platform showcasing technology,
+        creativity, digital solutions and modern innovation.
+    </p>
+</section>
+
+
+<section class="info-section" id="service">
+    <h2>Our <span>Services</span></h2>
+    <p>
+        Web development, software solutions, technology
+        learning and digital design, hardware,software projects building & IOT projects .
+    </p>
+</section>
+
+
+<section class="info-section" id="design">
+    <h2>Our <span>Design</span></h2>
+    <p>
+        Modern interfaces, responsive layouts and creative
+        digital experiences.
+    </p>
+</section>
+
+
+<section class="info-section" id="contact">
+    <h2>Contact <span>Us</span></h2>
+    <p>
+        Interested in Simon Solutions?
+        Get in touch and explore our platform,
+        cell:- 9581126353
+    </p>
+
+    <a href="mailto:your-email@example.com"
+       class="join-btn">EMAIL US</a>
+</section>
+
+</main>
+
+
+<footer>
+    <p>© 2026 Simon Solutions. All Rights Reserved.</p>
+</footer>
+
+
+<script>
+
+    // Login demonstration
+    document.getElementById("loginForm")
+    .addEventListener("submit", function(event) {
+
+        event.preventDefault();
+
+        document.getElementById("loginMessage")
+        .textContent =
+        "Demo login submitted successfully!";
+
+    });
+
+
+    // Search navigation
+    document.getElementById("searchForm")
+    .addEventListener("submit", function(event) {
+
+        event.preventDefault();
+
+        let query = document.getElementById("searchInput")
+        .value.toLowerCase().trim();
+
+        let sections = [
+            "home",
+            "about",
+            "service",
+            "design",
+            "contact"
+        ];
+
+        let found = sections.find(section =>
+            section.includes(query)
+        );
+
+        if(found) {
+            document.getElementById(found)
+            .scrollIntoView({behavior: "smooth"});
+        } else {
+            alert("No matching section found!");
+        }
+
+    });
+
+</script>
+
+</body>
+</html>
+
